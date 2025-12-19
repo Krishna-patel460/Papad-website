@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Homemad Papad</title>
+  <link rel="stylesheet" href="papad.css" />
+  <script src="papad.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@100..700&family=Poppins:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+</head>
+<body>
+  <header>
+    <ul class="navlist">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#Diwali-Special">Diwali Special</a></li>
+      <li><a href="#Mari-Papad">Mari Papad</a></li>
+      <li><a href="#Jeera-Papad">Jeera Papad</a></li>
+      <li><a href="#Lasan-Papad">Lasan Papad</a></li>
+      <li><a href="#Hing-Papad">Hing Papad</a></li>
+      <li><a href="#Punjabi-Papad">Punjabi Papad</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ul>
+    <div class="nav-icons">
+      <i class="fas fa-search" id="search-icon"></i>
+      <i class="fas fa-shopping-cart"></i>
+    </div>
+    <div class="search-container">
+  <input type="text" id="search-input" placeholder="Search papad..." />
+  <button id="search-submit">Search</button>
+</div>
+
+  </header><br>
+  <br>
+  <div class="cart-container" id="cart-container">
+  <h3>Your Cart</h3>
+  <ul id="cart-items"></ul>
+  <p id="cart-total">Total: ₹0</p>
+  <button onclick="checkout()">Checkout</button>
+  <button onclick="clearCart()">Clear Cart</button>
+</div>
+
+<section class="papad-slider-section" id="papad-slider">
+  <h2 class="section-title">Our Papad Collection!</h2>
+  <div class="papad-slider-wrapper">
+    <div class="papad-slider">
+      <div><img src="maripapad.png" alt="Papad 1" />
+      <p><strong>Mari Papad</strong></p>
+      </div>
+      <div>
+      <img src="Jeerapapad.png" alt="Papad 2" />
+      <p><strong>Jeera Papad</strong></p>
+      </div>
+      <div>
+      <img src="lasanpapad.png" alt="Papad 3" />
+      <p><strong>Lasan(Garlic) Papad</strong></p>
+      </div>
+      <div>
+      <img src="Diwalimathiya.png" alt="Papad 4" />
+      <p><strong>Mathiya Papad</strong></p>
+      </div>
+      <div>
+      <img src="punjabipapd.png" alt="Papad 5" />
+      <p><strong>Punjabi Papad</strong></p>
+      </div>
+      <div>
+      <img src="Diwalichorafadi.png" alt="Papad 5" />
+      <p><strong>Chorafadi Papad</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+       <section class="home" id="home">
+  <div class="home-text">
+    <h2>Welcome <br> to <span>maaa</span> ke hath ka papad!</h2><br>
+    <h5>Authentic, Hand-Rolled, Sun-Dried Papads Made with Love 💛<br><br>
+    Bringing you the taste of tradition straight from our kitchen to your home.</h5>
+  </div>
+  <div class="home-img">
+    <img src="homemadepapdhome.png" alt="Homemade papad" />
+  </div>
+</section>
+
+<section class="Diwali-Special" id="Diwali-Special">
+   <div class="diwali-text">
+    <h2>🎉 Diwali Special Chorafali!</h2><br>
+      <p>
+        Celebrate the joy of Diwali with our <strong>crispy, tangy <br>Chorafali Papad 
+        </strong> a festive favorite made fresh at home! <br> <br> Handcrafted using traditional Gujarati recipes,<br> these light and airy delights are spiced with hing,<br> black salt, and a touch of homemade masala. <br> <br>
+      </p>
+      <p>
+        Perfect as a snack with tea or to serve your guests <br> during Diwali get-togethers.Give your family a taste <br>of tradition with every crunchy bite!
+      </p>
+
+  </div>
+  <div class="diwali-img" id="diwali-img">
+    <img src="Diwalichorafadi.png" alt="special chorafadi">
+  </div>
+  <p><strong>₹80</strong> / 200g</p>
+  <div class="button-group">
+    <button class="btn-cart" onclick="addToCart('Spicy Mari Papad', 80)"><i class="fas fa-shopping-cart"></i>Add to Cart</button>
+    <button class="btn-buy" onclick="buyNow('Spicy Mari Papad', 80)">Buy Now</button>
+  </div>
+</section>
+
+<section class="Diwali-Special" id="Diwali-mathiya">
+  <div class="diwali-text">
+    <h2>🎉 Diwali Special Mathiya!</h2><br>
+      <p>
+        Celebrate the joy of Diwali with our <strong>crispy, sweeter <br>Mathiya Papad
+        </strong> a festive favorite made fresh at home! <br> <br> Handcrafted using traditional Gujarati recipes,<br> these light and airy delights are spiced with hing,<br> black salt, and a touch of homemade masala. <br> <br>
+      </p>
+      <p>
+        Perfect as a snack with tea or to serve your guests <br> during Diwali get-togethers.Give your family a taste <br>of tradition with every crunchy bite!
+      </p>
+
+  </div>
+  <div class="diwali-img" id="diwali-img">
+    <img src="Diwalimathiya.png" alt="special chorafadi">
+  </div>
+  <p><strong>₹80</strong> / 200g</p>
+  <div class="button-group">
+    <button class="btn-cart" onclick="addToCart('Spicy Mari Papad', 80)"><i class="fas fa-shopping-cart"></i>Add to Cart</button>
+    <button class="btn-buy" onclick="buyNow('Spicy Mari Papad', 80)">Buy Now</button>
+  </div>
+</section>
+
+<section class="Diwali-Special" id="Mari-Papad">
+  <div class="diwali-text">
+    <h2>🌶️ Spicy Mari Papad</h2> <br>
+    <p><strong>Bold, Peppery & Full of Punch</strong></p><br>
+    <p>Craving a strong kick of spice? Our Spicy Mari Papad <br>is packed with crushed black pepper and traditional <br> Indian masalas that awaken your taste buds with <br> every crunchy bite.</p><br>
+    <p>It’s the perfect companion for meals or tea-time snacks <br> for those who like it hot and bold.</p>
+  </div>
+  <div class="diwali-img" id="diwali-img">
+    <img src="maripapad.png" alt="special chorafadi">
+  </div>
+  <p><strong>₹80</strong> / 200g</p>
+  <div class="button-group">
+    <button class="btn-cart" onclick="addToCart('Spicy Mari Papad', 80)"><i class="fas fa-shopping-cart"></i>Add to Cart</button>
+    <button class="btn-buy" onclick="buyNow('Spicy Mari Papad', 80)">Buy Now</button>
+  </div>
+</section>
+ 
+<section class="Diwali-Special" id="Jeera-Papad">
+  <div class="diwali-text">
+    <h2>🌿 Jeera Papad</h2> <br>
+    <p><strong>Bold, Peppery & Full of Punch</strong></p><br>
+    <p>Mild, aromatic, and incredibly flavorful, our Jeera <br>Papad is loaded with roasted cumin seeds <br> that add a warm earthy taste. </p><br>
+    <p>Loved by all age groups, this papad is light on spice <br> but rich in flavor — a true all-rounder <br>on your plate.</p>
+  </div>
+   <div class="diwali-img" id="diwali-img">
+    <img src="Jeerapapad.png" alt="special chorafadi">
+  </div>
+  <p><strong>₹80</strong> / 200g</p>
+  <div class="button-group">
+    <button class="btn-cart" onclick="addToCart('Jeera Papad', 80)"><i class="fas fa-shopping-cart"></i>Add to Cart</button>
+    <button class="btn-buy" onclick="buyNow('Jeera Papad', 80)">Buy Now</button>
+  </div>
+</section>
+
+<section class="Diwali-Special" id="Lasan-Papad">
+  <div class="diwali-text">
+    <h2>🧄 Lasan (Garlic) Papad</h2> <br>
+    <p> <bold>Garlic Goodness in Every Crunch</bold></p><br>
+    <p>If you're a garlic lover, this one's for you! The Lasan <br> Papad is generously infused with <br> crushed garlic and select spices to deliver a savory  <br>and slightly pungent flavor.</p><br>
+    <p>Serve it roasted or fried for a robust, homestyle taste <br> that lingers deliciously..</p>
+  </div>
+   <div class="diwali-img" id="diwali-img">
+    <img src="lasanpapad.png" alt="special chorafadi">
+  </div>
+  <p><strong>₹80</strong> / 200g</p>
+  <div class="button-group">
+    <button class="btn-cart" onclick="addToCart('Lasan (Garlic) Papad', 80)"><i class="fas fa-shopping-cart"></i>Add to Cart</button>
+    <button class="btn-buy" onclick="buyNow('Lasan (Garlic) Papad', 80)">Buy Now</button>
+  </div>
+</section>
+
+<section class="Diwali-Special" id="Hing-Papad">
+  <div class="diwali-text">
+    <h2>🌿 Hing Papad (Asafoetida Papad)</h2> <br>
+    <p><strong>Traditional Taste with Digestive Benefits</strong></p><br>
+    <p>Our Hing Papad blends the sharp aroma of asafoetida (hing) <br> with flavorful spices to create  <br>a truly traditional experience.</p><br>
+    <p>Known not only for its distinct taste but also for aiding <br> digestion, this papad is a must-have after <br> meals in many Indian homes.</p>
+  </div>
+   <div class="diwali-img" id="diwali-img">
+    <img src="homemadepapdhome.png" alt="special chorafadi">
+  </div>
+  <p><strong>₹80</strong> / 200g</p>
+  <div class="button-group">
+    <button class="btn-cart" onclick="addToCart(' Hing Papad (Asafoetida Papad)', 80)"><i class="fas fa-shopping-cart"></i>Add to Cart</button>
+    <button class="btn-buy" onclick="buyNow(' Hing Papad (Asafoetida Papad)', 80)">Buy Now</button>
+  </div>
+</section>
+
+<section class="Diwali-Special" id="Punjabi-Papad">
+  <div class="diwali-text">
+    <h2>🧅 Punjabi Masala Papad</h2> <br>
+    <p><strong>North Indian Masala Magic</strong></p><br>
+    <p>Inspired by Punjab’s bold flavors, our Punjabi Papad is <br>rich, spicy, and absolutely addictive.</p><br>
+    <p>Bursting with black pepper, red chilli, ajwain, and other <br>spices, it’s perfect as a spicy snack or side dish <br> that adds a true dhaba-style zing to your meals.</p>
+  </div>
+   <div class="diwali-img" id="diwali-img">
+    <img src="punjabipapd.png" alt="special chorafadi">
+  </div>
+  <p><strong>₹80</strong> / 200g</p>
+  <div class="button-group">
+    <button class="btn-cart" onclick="addToCart(' Punjabi Masala Papad', 80)"><i class="fas fa-shopping-cart"></i>Add to Cart</button>
+    <button class="btn-buy" onclick="buyNow(' Punjabi Masala Papad', 80)">Buy Now</button>
+  </div>
+</section>
+
+<section class="Diwali-Special" id="about">
+  <div class="diwali-text">
+    <h2>🏡 About Us</h2> <br>
+    <p><strong>From Our Kitchen to Yours – With Love and Tradition</strong>
+    </p><br>
+    <p>At Maa Ke Haath Ka Papad, we believe that the best flavors come from the heart. <br> What started as a small kitchen passion by Vaishaliben Patel soon became <br> a trusted name in homemade papads, loved by families across the region.</p> <br>
+    <p>Every papad we make is hand-rolled, sun-dried, and crafted with care, using <br>age-old recipes passed down through generations. We use only the finest lentils,<br> spices, and ingredients — with no preservatives or artificial additives — so that <br> you and your loved ones can enjoy the authentic taste of home.</p>
+    <p>Whether it’s the spicy kick of Mari Papad, the classic crunch of Jeera, or the <br> bold punch of Lasan, our papads bring comfort, flavor, and a sense of nostalgia <br> to every meal.</p><br>
+    <p>Because good food doesn’t just fill the stomach — it fills the soul.</p>
+    <p>Thank you for supporting our small business and helping us share a piece of our home with yours. 💛</p>
+  </div>
+</section>
+
+
+<section class="Diwali-Special" id="contact">
+  <div class="diwali-text">
+    <h2>📞 Contact Us</h2><br>
+    <p class="subtitle"><strong>We’d Love to Hear From You!</strong></p>
+    <p>Have a question, want to place a bulk order, or just want to say hello? We’re always happy to connect with papad lovers like you!</p>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p><i class="fas fa-map-marker-alt"></i> <strong>Address:</strong><br>Patel House, Near ABC Circle, Rajpipla, Gujarat - 393145</p>
+
+        <p><i class="fas fa-phone-alt"></i> <strong>Phone / WhatsApp:</strong><br>+91 98765 43210<br><span class="note">Available from 9 AM to 8 PM</span></p>
+
+        <p><i class="fas fa-envelope"></i> <strong>Email:</strong><br>maapapad@gmail.com</p>
+      </div>
+
+      <div class="contact-social">
+        <p><i class="fas fa-share-alt"></i> <strong>Social Media:</strong></p>
+        <p>Follow us on Instagram & Facebook for updates and offers!</p>
+        <p>
+          👉 <a href="#" target="_blank">Instagram</a><br>
+          👉 <a href="#" target="_blank">Facebook</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  
+
+</html>
